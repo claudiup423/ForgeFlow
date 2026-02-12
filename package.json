@@ -1,0 +1,22 @@
+{
+  "name": "forgeflow",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "dev:api": "cd apps/api && uvicorn main:app --reload --port 8000",
+    "build": "npm run build --workspace=apps/web",
+    "test": "npm run test --workspaces --if-present",
+    "test:api": "cd apps/api && python -m pytest",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "schemas:generate": "npm run generate --workspace=packages/schemas"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

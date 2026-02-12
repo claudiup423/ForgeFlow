@@ -1,0 +1,146 @@
+{
+  "schema_version": 2,
+  "app_version": "0.1.0",
+  "saved_at": "2026-02-12T12:30:00.000Z",
+  "project_id": "proj-aabbccdd-1234-5678-9abc-def012345678",
+  "level_id": "lvl-11223344-5566-7788-99aa-bbccddeeff00",
+  "level_name": "Forest Arena",
+  "editor_settings": {
+    "gridSize": 32,
+    "snapToGrid": true,
+    "showGrid": true,
+    "showLabels": true,
+    "showRoutes": true,
+    "unitConfig": {
+      "unitsPerMeter": 1,
+      "system": "metric"
+    },
+    "snapConfig": {
+      "mode": "edge",
+      "tolerance": 8
+    },
+    "zoom": 1.5,
+    "panOffset": { "x": -200, "y": -100 }
+  },
+  "editor_state": {
+    "zones": {
+      "zone-001": {
+        "id": "zone-001",
+        "type": "spawn",
+        "label": "Player Spawn",
+        "position": { "x": 100, "y": 100 },
+        "dimensions": { "width": 200, "height": 150 },
+        "shape": "rectangle",
+        "zIndex": 0,
+        "createdAt": "2026-02-12T10:00:00.000Z",
+        "updatedAt": "2026-02-12T10:00:00.000Z"
+      },
+      "zone-002": {
+        "id": "zone-002",
+        "type": "combat",
+        "label": "Battle Arena",
+        "position": { "x": 400, "y": 300 },
+        "dimensions": { "width": 300, "height": 300 },
+        "shape": "rectangle",
+        "zIndex": 1,
+        "createdAt": "2026-02-12T10:01:00.000Z",
+        "updatedAt": "2026-02-12T10:01:00.000Z"
+      },
+      "zone-003": {
+        "id": "zone-003",
+        "type": "boss",
+        "label": "Dragon Lair",
+        "position": { "x": 800, "y": 200 },
+        "dimensions": { "width": 250, "height": 250 },
+        "shape": "circle",
+        "radius": 125,
+        "zIndex": 2,
+        "createdAt": "2026-02-12T10:02:00.000Z",
+        "updatedAt": "2026-02-12T10:02:00.000Z"
+      }
+    },
+    "routes": {
+      "route-001": {
+        "id": "route-001",
+        "label": "Main Path",
+        "points": [
+          { "position": { "x": 200, "y": 175 } },
+          { "position": { "x": 400, "y": 450 } }
+        ],
+        "sourceZoneId": "zone-001",
+        "targetZoneId": "zone-002",
+        "terrain": "path",
+        "terrainCost": 1.0,
+        "movementSpeedMultiplier": 1.0,
+        "color": "#06B6D4",
+        "width": 3,
+        "animated": false,
+        "createdAt": "2026-02-12T10:05:00.000Z",
+        "updatedAt": "2026-02-12T10:05:00.000Z"
+      },
+      "route-002": {
+        "id": "route-002",
+        "label": "River Crossing",
+        "points": [
+          { "position": { "x": 550, "y": 450 } },
+          { "position": { "x": 800, "y": 325 } }
+        ],
+        "sourceZoneId": "zone-002",
+        "targetZoneId": "zone-003",
+        "terrain": "bridge",
+        "terrainCost": 1.2,
+        "movementSpeedMultiplier": 0.8,
+        "color": "#8B5CF6",
+        "width": 4,
+        "animated": true,
+        "createdAt": "2026-02-12T10:06:00.000Z",
+        "updatedAt": "2026-02-12T10:06:00.000Z"
+      }
+    },
+    "pois": {
+      "poi-001": {
+        "id": "poi-001",
+        "type": "spawn",
+        "label": "Player Start",
+        "position": { "x": 150, "y": 150 },
+        "zoneId": "zone-001",
+        "createdAt": "2026-02-12T10:03:00.000Z",
+        "updatedAt": "2026-02-12T10:03:00.000Z"
+      },
+      "poi-002": {
+        "id": "poi-002",
+        "type": "enemy",
+        "label": "Goblin Patrol",
+        "position": { "x": 450, "y": 400 },
+        "zoneId": "zone-002",
+        "triggerRadius": 50,
+        "createdAt": "2026-02-12T10:04:00.000Z",
+        "updatedAt": "2026-02-12T10:04:00.000Z"
+      },
+      "poi-003": {
+        "id": "poi-003",
+        "type": "collectible",
+        "label": "Health Potion",
+        "position": { "x": 600, "y": 350 },
+        "createdAt": "2026-02-12T10:04:30.000Z",
+        "updatedAt": "2026-02-12T10:04:30.000Z"
+      }
+    },
+    "biomes": {
+      "biome-001": {
+        "id": "biome-001",
+        "type": "forest",
+        "label": "Dense Forest",
+        "cells": [[0, 0], [0, 1], [1, 0], [1, 1]],
+        "gameplayModifiers": {
+          "movementSpeedMultiplier": 0.9,
+          "visibilityRange": 80,
+          "damageMultiplier": 1.0,
+          "enabled": true
+        },
+        "createdAt": "2026-02-12T10:07:00.000Z",
+        "updatedAt": "2026-02-12T10:07:00.000Z"
+      }
+    }
+  }
+}

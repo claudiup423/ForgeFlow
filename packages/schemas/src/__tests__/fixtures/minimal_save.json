@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "saved_at": "2026-02-12T10:00:00.000Z",
+  "project_id": "proj-00000000-0000-0000-0000-000000000001",
+  "level_id": "lvl-00000000-0000-0000-0000-000000000001",
+  "level_name": "Empty Level",
+  "editor_settings": {
+    "gridSize": 32,
+    "snapToGrid": true,
+    "showGrid": true,
+    "showLabels": true,
+    "showRoutes": true,
+    "unitConfig": {
+      "unitsPerMeter": 1,
+      "system": "metric"
+    },
+    "snapConfig": {
+      "mode": "grid",
+      "tolerance": 10
+    },
+    "zoom": 1,
+    "panOffset": { "x": 0, "y": 0 }
+  },
+  "editor_state": {
+    "zones": {},
+    "routes": {},
+    "pois": {},
+    "biomes": {}
+  }
+}

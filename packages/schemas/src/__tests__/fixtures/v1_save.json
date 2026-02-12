@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "saved_at": "2026-01-15T08:00:00.000Z",
+  "project_id": "proj-old-00000000-0000-0000-000000000001",
+  "level_id": "lvl-old-00000000-0000-0000-000000000001",
+  "level_name": "Legacy Level",
+  "editor_settings": {
+    "gridSize": 32,
+    "snapToGrid": true,
+    "showGrid": true,
+    "showLabels": true,
+    "showRoutes": true
+  },
+  "editor_state": {
+    "zones": {
+      "zone-legacy-001": {
+        "id": "zone-legacy-001",
+        "type": "spawn",
+        "label": "Old Spawn",
+        "position": { "x": 50, "y": 50 },
+        "dimensions": { "width": 100, "height": 100 },
+        "createdAt": "2026-01-15T08:00:00.000Z",
+        "updatedAt": "2026-01-15T08:00:00.000Z"
+      }
+    },
+    "routes": {},
+    "pois": {},
+    "biomes": {}
+  }
+}
